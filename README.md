@@ -75,6 +75,3 @@
 
 <br>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=hyeonjim&theme=radical&hide_border=true" height="165" />
-</div>
