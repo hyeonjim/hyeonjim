@@ -56,6 +56,7 @@
 | [PIVIEW](https://github.com/hyeonjim/PiView) | AI 피부 진단부터 화장품 추천·루틴 관리까지 스마트 뷰티 플랫폼 |
 | [Coordinator](https://github.com/hyeonjim/Coordinator) | 실시간 동시 코드 편집 협업 툴 |
 | [F!NK](https://github.com/hyeonjim/FINK) | AI 기반 금융 상품 추천 서비스 |
+| [Dessertgame](https://github.com/hyeonjim/Dessertgame) | 수박게임을 기반으로 한 웹앱게임 |
  
 </td>
     <td valign="top" width="40%">
