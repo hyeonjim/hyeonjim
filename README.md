@@ -58,7 +58,7 @@
 | 프로젝트 | 설명 |
 |---|---|
 | [HappyNurse](https://github.com/hyeonjim/HappyNurse) | 간호사 업무 자동화 멀티 디바이스 시스템 |
-| [PIVIEW](https://github.com/hyeonjim/PiView) | AI 피부 진단부터 화장품 추천·루틴 관리까지 스마트 뷰티 플랫폼 |
+| [PIVIEW](https://github.com/hyeonjim/PiView) | AI 피부 진단부터 화장품 추천·루틴 관리 스마트 뷰티 플랫폼 |
 | [Coordinator](https://github.com/hyeonjim/Coordinator) | 실시간 동시 코드 편집 협업 툴 |
 | [F!NK](https://github.com/hyeonjim/FINK) | AI 기반 금융 상품 추천 서비스 |
 | [Dessertgame](https://github.com/hyeonjim/Dessertgame) | 1인개발 웹앱 퍼즐게임 |
